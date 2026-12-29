@@ -5,38 +5,7 @@ public class Sudoku {
         tokenizer(s);
     }
 
-    public Sudoku(){ //generates a board
-        int[][] gen = new int[9][9];
-        int i = 1;
-        while(i<=17){
-            int k = (int)(Math.random()*9);
-            int p = (int)(Math.random()*9);
-            int l = (int)(Math.random()*9)+1;
-           
-            //isViable method needed
-            if(gen[k][p]==0 && isViable(gen, k, p, l)){
-            gen[k][p]=l;
-            i++;
-            }
-        }
-        tokenizer(gen);
-    }
-
-    private boolean isViable(int[][] b, int k, int p, int l){
-        for(int i = 0; i <9; i++){
-             for(int j = 0; j<9; j++){
-                 for (int h = topBox(k); h < 3+topBox(k); h++) {
-                     for(int m=topBox(p); m<3+topBox(p);m++){
-                         if(b[k][i]==l || b[j][p]==l || b[h][m]==l){
-                         return false;
-                 }
-             }
-         }
-     }
-        }
-         return true;
-     }
-
+    
 
     private void tokenizer(int[][] s){ //makes the board comprise of cells instead of ints 
         for (int i = 0; i < 9; i++){
