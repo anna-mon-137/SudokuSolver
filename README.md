@@ -1,0 +1,1 @@
+Hello! This is my mid-year project for my AP Computer Science course in my junior year of high school. I have chosen to upload it as proof of my programming abilities. All of the code was written by me without AI, except for lines 9-21 on Sudoku.java. You can run it through the main file. Enjoy!
