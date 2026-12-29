@@ -19,8 +19,6 @@ public class Main {
             s.print();
             System.out.println("If you would like me to solve the board, type s.");
             action = input.nextLine();
-            action.strip();
-            action.toLowerCase();
             if(action.equals("s")){
                 s.solve();
                 System.out.println("Here is your finished board:");
